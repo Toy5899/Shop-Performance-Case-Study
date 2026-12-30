@@ -1,45 +1,176 @@
-# Online Shop Performance Analysis
+# 🛍️ Shop Performance Analysis Dashboard
 
-## Project Overview
-This project analyses the performance of an online shop from January 2024 to June 2026. The analysis focuses on revenue, orders, products, customers, payments and discounts.
+<p align="center">
+  <img src="https://img.shields.io/badge/PROJECT-Shop%20Performance-2563EB?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/TOOL-Python-FACC15?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/DASHBOARD-Interactive-16A34A?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/STATUS-Completed-success?style=for-the-badge" />
+</p>
 
-## Tools Used
-- Python
-- Pandas
-- Databricks
-- Looker Studio
-- GitHub
+<p align="center">
+  <i>Turning sales data into meaningful business insights.</i>
+</p>
 
-## Data Preparation
-The project used four datasets: Orders, Products, Customers and Payments. The data was cleaned, checked for missing values and duplicates, and joined to create one final dataset for analysis.
+---
 
-Revenue and Actual Revenue were calculated, with only completed and paid orders counted as Actual Revenue.
+## 📊 Project Overview
 
-## Dashboard
-A Looker Studio dashboard was created to analyse:
-- Revenue and orders
-- Monthly revenue trends
-- Product and category performance
-- Customer and city performance
-- Order and payment performance
-- Discount performance
+The Shop Performance Case Study focuses on analysing business sales data to understand shop performance and monitor important business metrics.
 
-## Key Insights
-- The shop generated approximately 2.99M in Actual Revenue.
-- Electronics was the highest revenue-generating category.
-- Accessories recorded the highest number of units sold.
-- Tehran was the highest-value city.
-- Regular customers generated the most revenue.
-- Revenue declined during the first half of 2026.
-- Higher discounts did not significantly increase order size.
+The aim of this project was to transform raw sales data into meaningful insights through data analysis and an interactive dashboard.
 
-## Recommendations
-- Focus on high-value products and categories.
-- Review the discount strategy.
-- Investigate the revenue decline experienced in 2026.
+I analysed order data to evaluate revenue, order volumes and Average Order Value (AOV). The results were presented through a dashboard designed to make business performance easier to understand and monitor.
 
-## Conclusion
-The analysis provided a clear overview of the shop's sales, customer and operational performance and identified opportunities for improving revenue and business performance.
+## 🎯 Project Objectives
+
+The main objectives of this project were to:
+
+- 💰 Analyse total sales revenue.
+- 🛒 Monitor the number of orders.
+- 📈 Calculate and evaluate Average Order Value (AOV).
+- 🔍 Identify important business performance indicators.
+- 📊 Develop an interactive dashboard.
+- 💡 Present meaningful insights to support business decisions.
+
+## 🛠️ Tools and Technologies
+
+The following tools and technologies were used during the project:
+
+| Tool | Purpose |
+|---|---|
+| 🐍 Python | Data analysis and preparation |
+| 🐼 Pandas | Data manipulation and analysis |
+| 📒 Databricks | Working with the project dataset |
+| 📄 CSV | Source data format |
+| 🎨 Lovable | Interactive dashboard development |
+| 🐙 GitHub | Project documentation and version control |
+
+## 📌 Key Performance Indicators (KPIs)
+
+The dashboard focuses on three main Key Performance Indicators:
+
+| KPI | Actual Performance |
+|---|---:|
+| 💰 Total Revenue | R2,990,114.95 |
+| 🛒 Total Orders | 42,721 |
+| 📈 Average Order Value | R69.99 |
+
+### Understanding the KPIs
+
+- **Total Revenue:** Measures the total sales income generated.
+- **Total Orders:** Shows the total number of orders recorded.
+- **Average Order Value (AOV):** Measures the average amount spent per order.
+
+**AOV Formula:**
+
+Average Order Value = Total Revenue ÷ Total Orders
+
+## 📊 Interactive Dashboard
+
+An interactive dashboard was developed to present the shop performance results.
+
+The dashboard includes:
+
+- KPI cards displaying important business metrics.
+- Sales performance visualisations.
+- Three interactive slicers to filter and explore the data.
+- Visual summaries to make business performance easier to understand.
+
+### 🔗 View the Dashboard
+
+[**Open Shop Performance Dashboard**](https://pixel-perfect-render-85887.lovable.app/)
+
+## 🔍 Project Workflow
+
+The project followed these main stages:
+
+### 1. Data Collection
+- Loaded the available shop performance dataset.
+- Identified the relevant columns required for analysis.
+
+### 2. Data Preparation
+- Inspected the dataset.
+- Prepared the data for analysis.
+- Worked with the cleaned CSV file.
+
+### 3. Data Analysis
+- Analysed total revenue.
+- Evaluated order volumes.
+- Calculated Average Order Value.
+- Identified the main performance indicators.
+
+### 4. Dashboard Development
+- Created KPI cards.
+- Developed dashboard visualisations.
+- Added three interactive slicers.
+- Organised the dashboard to make the information easy to understand.
+
+### 5. Final Review
+- Reviewed the dashboard.
+- Checked the displayed KPI values.
+- Prepared the project for presentation.
+
+## 💡 Key Business Insights
+
+The analysis provides an overview of shop performance through three important measures:
+
+- **Revenue:** Shows the overall sales income generated by the business.
+- **Orders:** Provides an indication of order activity.
+- **Average Order Value:** Helps measure the average value of each order.
+
+Together, these KPIs provide a useful starting point for monitoring business performance and identifying areas that may require further investigation.
+
+## 📁 Project Structure
+
+The following is the suggested organisation of the GitHub repository:
+
+```text
+Shop-Performance-Case-Study/
+│
+├── README.md
+│
+├── data/
+│   └── final_shop_analysis.csv
+│
+├── notebooks/
+│   └── Shop_Performance_Analysis
+│
+└── dashboard/
+    └── Dashboard_Link.txt
+```
+
+*Note: Update the folder and file names if your actual GitHub repository uses a different structure.*
+
+## 🎓 Skills Demonstrated
+
+Through this project, I developed and demonstrated skills in:
+
+- 🧹 Data cleaning and preparation.
+- 🔎 Exploratory Data Analysis (EDA).
+- 🐍 Python and Pandas.
+- 📊 KPI calculation and interpretation.
+- 📈 Business performance analysis.
+- 🎨 Dashboard development.
+- 📉 Data visualisation.
+- 💡 Communicating business insights.
+
+## 🏁 Conclusion
+
+This Shop Performance Case Study demonstrates how data analytics can be used to monitor business performance and turn raw data into meaningful information.
+
+By analysing revenue, orders and Average Order Value, I was able to develop a clearer view of shop performance and present the results through an interactive dashboard.
+
+The project strengthened my practical understanding of data analysis, KPI monitoring, business reporting and dashboard development.
+
+---
+
+## 👩‍💻 Project Author
+
+**Data Analytics Portfolio Project**
+
+*Turning data into meaningful business insights.* 📊
+
+
 
 
 
